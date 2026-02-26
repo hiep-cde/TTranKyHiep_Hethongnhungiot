@@ -1,0 +1,14 @@
+Src/stm32f401_gpio.o: ../Src/stm32f401_gpio.c ../Src/stm32f401re_gpio.h \
+ D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h \
+ D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h \
+ D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cmInstr.h \
+ D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cmFunc.h \
+ D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cmSimd.h \
+ D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/system_stm32f4xx.h
+../Src/stm32f401re_gpio.h:
+D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/stm32f401re.h:
+D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cm4.h:
+D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cmInstr.h:
+D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cmFunc.h:
+D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/core_cmSimd.h:
+D:/baihoc/năm\ 3/kì\ 2/TTCS/Thuvien/SDK_1.0.3_NUCLEO-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include/system_stm32f4xx.h:
